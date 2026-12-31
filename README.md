@@ -1,6 +1,6 @@
 # Sketchship
 
-Describe an app in plain English; get a real full-stack app, with its own database and sign-in, published on its own
+An agentic app builder: describe an app in plain English and get a real full-stack app, with its own database and sign-in, published on its own
 address.
 
 **Live:** https://dev.siliktech.com · **Demo video:** coming soon
@@ -11,6 +11,15 @@ The source code is private. This repository documents the design, decisions, pro
 removed on 2026-12-18 and no replacement coder service is configured, so the console, projects and publishing run but
 nothing generates new code until a coder service or a user's own model key is supplied. The documented end-to-end proof
 of generation dates from July 2026 (see Metrics).
+
+## The builder agent
+1. **Design:** a reasoning-role model turns the request into a typed backend specification.
+2. **Write:** a code-role model writes the app against that specification.
+3. **Check:** each stage's output is validated against what the user asked for; a weak or unwired result is rejected and
+   the agent moves to the next provider.
+4. **Iterate:** later turns refine the same app with the conversation history.
+
+Publishing then provisions the backend and ships the app, using validated names only.
 
 ## What it does
 - Projects: a user describes an app; a model returns the front end and a typed backend specification.
