@@ -12,5 +12,5 @@
 | Background generation and publish, polled | Edge proxy cuts requests at about 100 s | Status table and polling UI |
 | No ingress for the service, trust gateway headers | One authentication boundary instead of two | The service is only safe behind that gateway |
 | Seal user keys with the tenant id as additional data | A copied row is useless under another tenant | Key rotation needs a re-seal job |
-| A small Appwrite-compatible backend engine of my own | Own the data layer and its auth rather than run a 28-container stack | Compatibility gaps to track; its public status was not re-checked for this write-up |
+| A small Appwrite-compatible backend engine of my own | Own the data layer and its auth rather than run Appwrite's multi-container stack | Compatibility gaps to track; its public status was not re-checked for this write-up |
 | Say so in the UI when the free tier is a cascade | Users should not be told it is one named provider | Longer copy |

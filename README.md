@@ -35,7 +35,8 @@ validates, cleans and creates them.
 
 ## Stack
 Go · chi router · PostgreSQL · OpenID Connect · embedded vanilla JS console · a backend-as-a-service compatible with the
-Appwrite REST API (a small Go and PostgreSQL engine written as its own service) · a self-hosted deploy engine
+Appwrite REST API (a small Go and PostgreSQL engine written as its own service) · the open-source [Temps](https://github.com/gotempsh/temps) deploy platform (MIT/Apache-2.0), self-hosted and
+called through its API. Appwrite is a trademark of its owner; this project is not affiliated with it
 
 ## Documents
 [Architecture](docs/ARCHITECTURE.md) · [Decisions](docs/DECISIONS.md) · [Challenges](docs/CHALLENGES.md) ·
